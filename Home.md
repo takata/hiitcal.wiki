@@ -8,7 +8,7 @@
 
 [GoogleCalendar](http://j.mp/hiitcal2)
 
-[Twitter](http://j.mp/hiitcal)
+[Twitter](https://twitter.com/hiitcal)
 
 [WordPress](http://hiroshima.wp.itcal.link)
 
@@ -18,7 +18,7 @@
 
 [GoogleCalendar](http://j.mp/okaitcal2)
 
-[Twitter](http://j.mp/okaitcal)
+[Twitter](https://twitter.com/okaitcal)
 
 [WordPress](http://okayama.wp.itcal.link)
 
@@ -28,7 +28,7 @@
 
 [GoogleCalendar](http://j.mp/ymgitcal)
 
-[Twitter](http://j.mp/ymgitcal)
+[Twitter](https://twitter.com/ymgitcal)
 
 [WordPress](http://yamaguchi.wp.itcal.link)
 
